@@ -17,6 +17,10 @@ Needs Node.js 20+, Rust stable, MSVC Build Tools and WebView2.
 | Ctrl+Right | Next video |
 | Ctrl+Left | Go back |
 | Alt+P | Picture-in-picture |
+| Alt+N | Loudness leveling |
+| Alt+L | Loop video |
+| Alt+T | Always on top |
+| Alt+S | Sleep timer (15 to 60 minutes) |
 
-Also: close to tray, single instance, remembered speed, SponsorBlock sponsor skipping
+Also: close to tray, single instance, remembered speed, ad blocking, SponsorBlock segment skipping
 (data from sponsor.ajay.app, which receives the ID of each video you open).
