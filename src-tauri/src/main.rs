@@ -27,6 +27,7 @@ fn main() {
                 .inner_size(1280.0, 800.0)
                 .min_inner_size(640.0, 480.0)
                 .initialization_script(include_str!("inject.js"))
+                .initialization_script(include_str!("ui.js"))
                 .build()?;
 
             let open = MenuItem::with_id(app, "open", "Open YT Desk", true, None::<&str>)?;

@@ -16,6 +16,7 @@ Needs Node.js 20+, Rust stable, MSVC Build Tools and WebView2.
 | Ctrl+K | Search |
 | Ctrl+Right | Next video |
 | Ctrl+Left | Go back |
+| Alt+V | Theater mode (Esc leaves) |
 | Alt+P | Picture-in-picture |
 | Alt+N | Loudness leveling |
 | Alt+L | Loop video |

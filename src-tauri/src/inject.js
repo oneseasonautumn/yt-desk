@@ -8,7 +8,7 @@
   function toast(text) {
     if (!note) {
       note = document.createElement("div");
-      note.style.cssText = "position:fixed;left:24px;bottom:24px;z-index:99999;padding:10px 16px;border-radius:8px;background:#000d;color:#fff;font:14px Roboto,sans-serif";
+      note.style.cssText = "position:fixed;left:24px;bottom:96px;z-index:2147483647;padding:10px 16px;border-radius:8px;background:#000d;color:#fff;font:14px Roboto,sans-serif";
     }
     note.textContent = text;
     document.body.appendChild(note);
