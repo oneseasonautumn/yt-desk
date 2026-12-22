@@ -1,2 +1,22 @@
-# yt-desk
-adless yt desktop app
+# YT Desk
+Unofficial YouTube desktop client for Windows (Tauri 2), inspired by ytm-desk-next.
+Not affiliated with Google or YouTube.
+
+## Run
+Needs Node.js 20+, Rust stable, MSVC Build Tools and WebView2.
+
+    npm install
+    npm run dev      # try it
+    npm run build    # installer in src-tauri/target/release/bundle/nsis
+
+## Features
+| Key | Action |
+|---|---|
+| F11 | Fullscreen window |
+| Ctrl+K | Search |
+| Ctrl+Right | Next video |
+| Ctrl+Left | Go back |
+| Alt+P | Picture-in-picture |
+
+Also: close to tray, single instance, remembered speed, SponsorBlock sponsor skipping
+(data from sponsor.ajay.app, which receives the ID of each video you open).

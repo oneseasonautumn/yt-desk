@@ -1,0 +1,6 @@
+{
+  "identifier": "youtube",
+  "windows": ["main"],
+  "remote": { "urls": ["https://www.youtube.com/*"] },
+  "permissions": ["core:window:allow-is-fullscreen", "core:window:allow-set-fullscreen"]
+}
